@@ -1,0 +1,5 @@
+{
+  "name": "AI Headshot Photographer",
+  "description": "Upload a selfie, choose a style, and let AI generate a professional headshot for you. You can also use text prompts to edit and refine your images.",
+  "requestFramePermissions": []
+}
